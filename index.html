@@ -454,7 +454,7 @@ async function downloadReport(){
   };
 
   // ---- Tab 1: Support
-  const ws = wb.addWorksheet("Support",{views:[{showGridLines:false}]});
+  const ws = wb.addWorksheet("Support");
   ws.getColumn(1).width=46; ws.getColumn(2).width=8; ws.getColumn(3).width=70;
   let r = top(ws);
   const notes = svcs.map(notesFor).filter(n=>n.trim()).join("\n\n");
@@ -490,7 +490,7 @@ async function downloadReport(){
   const warm = uploads.warm;
   const plays = warm ? warm.rows.filter(x=>reportOpts.tracks.has(x.title)) : [];
   if (plays.length){
-    const wa = wb.addWorksheet("Full Airplay",{views:[{showGridLines:false}]});
+    const wa = wb.addWorksheet("Full Airplay");
     const multi = reportOpts.tracks.size>1;
     const heads = ["Date and Time"].concat(multi?["Title"]:[],["Radio Station","Country"]);
     [20].concat(multi?[26]:[],[38,20]).forEach((w,i)=>wa.getColumn(i+1).width=w);
