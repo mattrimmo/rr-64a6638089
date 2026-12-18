@@ -1,1 +1,19 @@
-{"campaigns":[]}
+{
+  "campaigns": [
+    {
+      "id": "e2yvhjfo",
+      "artist": "Joey Daniel",
+      "title": "Need I Say More EP",
+      "tag": "CECILLE RECORDS",
+      "services": [
+        "uk",
+        "intl",
+        "club"
+      ],
+      "created": 1797593762545,
+      "notes": {}
+    }
+  ],
+  "stationOverrides": {},
+  "deleted": []
+}
